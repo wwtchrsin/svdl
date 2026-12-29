@@ -16,7 +16,7 @@ must be set to the proper values:
 * `PUBLIC_BACKEND_SERVER`: URL address of the server the app will
 send requests to. In development mode it's http://localhost:3000. 
 * `PUBLIC_FILE_SERVER`: URL address of the server serving the files
-that has been downloaded. In development mode it's http://localhost:3000.
+that have been downloaded. In development mode it's http://localhost:3000.
 
 You can redefine the app name in the header and the page title by 
 modifying the `PUBLIC_APP_NAME` environment variable.
